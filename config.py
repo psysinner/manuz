@@ -4,7 +4,7 @@ from logging.handlers import RotatingFileHandler
 # Bot Configuration
 LOG_FILE_NAME = "bot.log"
 PORT = '5010'
-OWNER_ID = 7648094916
+OWNER_ID = 8364728667
 
 MSG_EFFECT = 5046509860389126442
 
@@ -13,13 +13,13 @@ SHORT_API = ""
 SHORT_TUT = "https://t.me/How_to_Download_7x/26"
 
 # Bot Configuration
-SESSION = "nezuko"
-TOKEN = "7771723623:AAHEEdxqc839ErLhmmax32D6JSPV6GxecOs"
+SESSION = "nez"
+TOKEN = "77717236"
 API_ID = "21375775"
 API_HASH = "24a8567a7fa9209f79d4643b191c1ae4"
-WORKERS = 200
+WORKERS = 5
 
-DB_URI = "mongodb+srv://nezu:nezu@cluster0.o5iq5tq.mongodb.net/?appName=Cluster0"
+DB_URI = "mongodb+srv:/"
 DB_NAME = "nezuko1"
 
 FSUBS = [] # Force Subscription Channels [channel_id, request_enabled, timer_in_minutes]
@@ -33,10 +33,10 @@ DB_CHANNEL = -1003789180735   # just put channel id dont add ""
 # Auto Delete Timer (seconds)
 AUTO_DEL = 300
 # Admin IDs
-ADMINS = [7668133494]
+ADMINS = [8076259467, 8377714574, 7882857675]
 # Bot Settings
 DISABLE_BTN = True
-PROTECT = True
+PROTECT = False
 
 # Messages Configuration
 MESSAGES = {
